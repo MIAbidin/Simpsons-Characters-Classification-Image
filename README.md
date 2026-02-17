@@ -76,3 +76,32 @@ Model menggunakan berbagai teknik augmentasi data untuk meningkatkan generalisas
 1. **Custom Early Stopping**: Menghentikan training ketika accuracy ≥ 95%
 2. **ModelCheckpoint**: Menyimpan best model berdasarkan validation loss
 3. **ReduceLROnPlateau**: Mengurangi learning rate ketika tidak ada improvement (patience=3, factor=0.2)
+
+## Cara Menjalankan Proyek
+
+### 1. Clone Repository
+```bash
+git clone https://github.com/MIAbidin/Simpsons-Characters-Classification-Image.git
+cd Simpsons-Characters-Classification-Image
+```
+
+### 2. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Jalankan Training
+Buka dan jalankan melalui **Jupyter Notebook** atau **Google Colab**:
+```
+notebook.ipynb
+```
+
+**Jika menggunakan Google Colab:**
+```python
+# Mount Google Drive untuk menyimpan model
+from google.colab import drive
+drive.mount('/content/drive')
+
+# Jalankan semua cell di notebook
+# Model akan tersimpan sebagai 'best_model.keras'
+```
